@@ -50,9 +50,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outlin
 .project-main:hover h4 { color: var(--accent); }
 .project-main:hover .open-arrow { transform: translate(2px, -2px); }
 .project-actions { display: flex; align-items: baseline; justify-content: flex-start; gap: 1rem; margin: -.7rem 0 .7rem; padding-left: calc(clamp(165px, 20vw, 240px) + clamp(1rem, 2.7vw, 2.3rem)); }
-.code-link, .preview-toggle { position: relative; color: var(--accent); font: .73rem/1.45 var(--mono); text-underline-offset: .22em; }
-.preview-toggle { padding: 0; border: 0; color: var(--muted); background: transparent; cursor: pointer; }
-.preview-toggle:hover { color: var(--accent); text-decoration: underline; }
+.code-link { position: relative; color: var(--accent); font: .73rem/1.45 var(--mono); text-underline-offset: .22em; }
 .code-link:hover, .about-links a:hover, .site-footer a:hover { text-decoration: underline; }
 .awards-list { padding: 0; margin-top: 1.15rem; list-style: none; border-top: 1px solid var(--ink); }
 .awards-list li { display: grid; grid-template-columns: minmax(9rem, .8fr) minmax(0, 2fr); gap: 1rem; align-items: baseline; padding-block: .8rem; border-bottom: 1px solid var(--line); font-size: .91rem; }
@@ -105,13 +103,23 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outlin
 }
 
 @media (max-width: 640px) {
-  .intro-section { display: flex; flex-direction: column; gap: 2.5rem; padding: 64px 0 72px; }
-  .intro-copy { order: 1; }
-  .profile-card { order: 0; display: grid; grid-template-columns: 96px minmax(0, 1fr); column-gap: 1rem; max-width: none; }
-  .portrait { width: 96px; height: 96px; margin: 0; }
-  .profile-facts { grid-column: 1 / -1; margin-top: 1.2rem; }
-  .intro-section h1 { max-width: 13ch; margin: 1rem 0 1.3rem; font-size: clamp(3.1rem, 14vw, 5rem); }
-  .intro-lede { font-size: 1.08rem; }
+  .intro-section {
+    grid-template-columns: minmax(0, 1fr) clamp(92px, 27vw, 165px);
+    align-items: start;
+    gap: clamp(.8rem, 4vw, 1.8rem);
+    padding: clamp(2.25rem, 8vw, 3.5rem) 0;
+  }
+  .intro-copy, .profile-card { min-width: 0; }
+  .intro-section h1 { margin: .8rem 0 1.1rem; font-size: clamp(1.8rem, 7.6vw, 3rem); line-height: 1.01; }
+  .intro-lede { font-size: clamp(.91rem, 2.9vw, 1.07rem); line-height: 1.48; }
+  .intro-body { margin-bottom: 1.2rem; font-size: .86rem; line-height: 1.55; }
+  .intro-actions { gap: .7rem; }
+  .intro-actions .text-link { overflow-wrap: anywhere; }
+  .profile-card { width: 100%; }
+  .portrait { width: 100%; height: auto; aspect-ratio: 1; margin-bottom: .8rem; }
+  .profile-facts { gap: .75rem; padding-top: .75rem; }
+  .profile-facts div { grid-template-columns: 1fr; gap: .16rem; }
+  .profile-facts dd { font-size: .76rem; line-height: 1.4; overflow-wrap: anywhere; }
   .experience-section { padding-top: 72px; }
   .experience-section .section-heading { display: block; padding-bottom: 1.8rem; }
   .experience-section .section-heading h2 { margin-top: .85rem; font-size: 3rem; }
@@ -141,7 +149,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outlin
   .open-arrow { display: none; }
   .item-kicker { font-size: .56rem; }
   .project-actions { padding-left: calc(31% + .78rem); margin: -.95rem 0 .65rem; gap: .8rem; }
-  .code-link, .preview-toggle { font-size: .66rem; }
+  .code-link { font-size: .66rem; }
   .awards-list li { grid-template-columns: 1fr; gap: .1rem; font-size: .84rem; }
   .about-links { gap: .5rem 1rem; }
 }

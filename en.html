@@ -26,23 +26,38 @@
     <header class="site-header">
       <a class="brand" href="#top">Zhangwei Chen</a>
       <nav class="site-nav" aria-label="Page navigation">
-        <a href="#experience">Education</a><a href="#work">Projects</a><a href="#awards">Awards</a><a href="#about">About me</a>
+        <a href="#about">About</a><a href="#experience">Experience</a><a href="#work">Projects</a><a href="#awards">Awards</a>
       </nav>
       <div class="header-links"><a href="https://github.com/Shiraikuroko123">GitHub ↗</a></div>
     </header>
     <main id="main">
-      <section id="experience" class="education" aria-labelledby="education-heading">
-        <h1 class="sr-only">Zhangwei Chen — Robotics and inference systems</h1>
-        <div class="education-strip">
-          <div class="school"><p class="eyebrow" id="education-heading">Education</p><h2>Wuhan University</h2><p class="degree">B.Eng. in Electronic Information Engineering</p></div>
-          <p class="study-dates"><time datetime="2022-09">Sep 2022</time> – <time datetime="2026-06">Jun 2026</time></p>
-          <dl class="grades"><div><dt>GPA</dt><dd>3.43 / 4.0</dd></div><div><dt>Average</dt><dd>85.37 / 100</dd></div><div><dt>English</dt><dd>CET-6</dd></div></dl>
-        </div>
+      <section class="intro-section" id="about" aria-labelledby="intro-title">
+        <div class="intro-copy"><p class="eyebrow">ABOUT / 01</p><h1 id="intro-title">Researching systems<br><em>you can inspect.</em></h1><p class="intro-lede">I study the timing structure of large-model inference, the runtime of vision-language-action policies, and the boundary between simulation and deployable robotics.</p><p class="intro-body">I turn those questions into measurable delays, actions, trajectories, and logs, then publish the experiments so they can be opened, reproduced, and extended.</p><div class="intro-actions" id="contact"><a class="button button-accent" href="assets/zhangwei-chen-cv.pdf">Download CV </a><a class="text-link" href="mailto:1911057162@qq.com">1911057162@qq.com </a></div></div>
+        <aside class="profile-card" aria-label="Profile"><div class="portrait"><img id="avatar-image" src="assets/avatar-placeholder.svg" alt="Avatar placeholder" width="320" height="320"></div><dl class="profile-facts"><div><dt>Based</dt><dd>Shenzhen · China</dd></div><div><dt>Education</dt><dd>Wuhan University / Electronic Information</dd></div><div><dt>Focus</dt><dd>LLM inference · VLA · computer vision</dd></div></dl></aside>
       </section>
+
+      <section class="experience-section section-block" id="experience" aria-labelledby="experience-title"><div class="section-heading"><p class="eyebrow">EXPERIENCE / 02</p><h2 id="experience-title">Experience &amp; training</h2><p>From industrial cameras and asynchronous inference to robot motion control, I keep placing software systems against observable boundaries.</p></div><div class="experience-list"><article class="experience-item"><time datetime="2026-01">2026.01 — 04</time><div><span class="item-kicker">INTERNSHIP / SHENZHEN</span><h3>Software engineering intern</h3><p>Shenzhen Yaqi Technology Co., Ltd. Integrated YOLO segmentation and ONNX Runtime into an industrial-camera pipeline, implementing asynchronous capture and inference in C++ / Qt.</p></div></article><article class="experience-item"><time datetime="2026">2026</time><div><span class="item-kicker">CAPSTONE / SCARA</span><h3>Machine-vision measurement and multi-axis motion control</h3><p>Connected visual measurement with multi-axis trajectory control, using a dedicated communication thread for dispatch, retries, and state feedback.</p></div></article><article class="experience-item"><time datetime="2022-09">2022.09 — 2026.06</time><div><span class="item-kicker">WUHAN UNIVERSITY</span><h3>Electronic Information Engineering</h3><p>Wuhan University, School of Electronic Information. Provincial second prize in mathematical modeling, MCM Honorable Mention, and a provincial second prize in the integrated-circuit innovation competition. GPA 3.43/4.0 with an 85.37/100 average.</p></div></article></div></section>
       <section id="work" aria-labelledby="work-title">
         <h2 id="work-title">Projects</h2>
         <h3 class="group-title" id="research-projects-title">Selected research &amp; engineering</h3>
         <div class="project-list" aria-labelledby="research-projects-title">
+        <article class="project-row">
+          <a class="project-main" href="https://shiraikuroko123.github.io/scara-vision-control/" aria-labelledby="title-scara-vision-control">
+            <div class="project-media"><video id="preview-scara-vision-control" muted playsinline loop preload="none" poster="assets/showcase/scara-workcell.webp" aria-label="SCARA arm moving between work areas during the thesis demonstration.">
+                <source src="assets/showcase/scara-preview.mp4" type="video/mp4">
+              </video></div>
+            <div class="project-copy">
+              <p class="item-kicker">Undergraduate thesis · Wuhan University</p>
+              <h4 id="title-scara-vision-control">Machine Vision and Multi-Axis Motion Control for a SCARA Robot</h4>
+              <p class="summary">I built a Qt/C++ workstation that maps image coordinates to the robot’s work plane, selects continuous joint trajectories and handles controller requests to send or retry a point.</p>
+            </div>
+            <span class="open-arrow" aria-hidden="true">↗</span>
+          </a>
+          <div class="project-actions">
+            <a class="code-link" href="https://github.com/Shiraikuroko123/scara-vision-control" aria-label="Source code for Machine Vision and Multi-Axis Motion Control for a SCARA Robot">Source code</a>
+            <button type="button" class="preview-toggle" aria-controls="preview-scara-vision-control" aria-label="Play preview of the SCARA robot" hidden>Play preview</button>
+          </div>
+        </article>
         <article class="project-row">
           <a class="project-main" href="https://shiraikuroko123.github.io/armbench-vla-runtime/" aria-labelledby="title-armbench-vla-runtime">
             <div class="project-media"><video id="preview-armbench-vla-runtime" muted playsinline loop preload="none" poster="assets/showcase/panda-simulation.webp" aria-label="Panda arm in the MuJoCo simulation.">
@@ -92,20 +107,6 @@
           <div class="project-actions">
             <a class="code-link" href="https://github.com/Shiraikuroko123/ral-controller-target-readback" aria-label="Source code for Reconstructing Cartesian Controller Targets from Replay Telemetry">Source code</a>
             <button type="button" class="preview-toggle" aria-controls="preview-ral-controller-target-readback" aria-label="Play preview of Reconstructing Cartesian Controller Targets from Replay Telemetry" hidden>Play preview</button>
-          </div>
-        </article>
-        <article class="project-row">
-          <a class="project-main" href="https://shiraikuroko123.github.io/scara-vision-control/" aria-labelledby="title-scara-vision-control">
-            <div class="project-media"><img src="assets/showcase/scara-workcell.webp" alt="The red SCARA arm above the parts tray in the thesis demonstration." loading="lazy" decoding="async"></div>
-            <div class="project-copy">
-              <p class="item-kicker">Undergraduate thesis · Wuhan University</p>
-              <h4 id="title-scara-vision-control">Machine Vision and Multi-Axis Motion Control for a SCARA Robot</h4>
-              <p class="summary">I built a Qt/C++ workstation that maps image coordinates to the robot’s work plane, selects continuous joint trajectories and handles controller requests to send or retry a point.</p>
-            </div>
-            <span class="open-arrow" aria-hidden="true">↗</span>
-          </a>
-          <div class="project-actions">
-            <a class="code-link" href="https://github.com/Shiraikuroko123/scara-vision-control" aria-label="Source code for Machine Vision and Multi-Axis Motion Control for a SCARA Robot">Source code</a>
           </div>
         </article>
         <article class="project-row">
@@ -163,12 +164,6 @@
           <li><strong>Honorable Mention</strong><span>Mathematical Contest in Modeling (MCM)</span></li>
           <li><strong>Provincial Second Prize</strong><span>China College Students Integrated Circuit Innovation and Entrepreneurship Competition</span></li>
         </ul>
-      </section>
-      <section id="about" aria-labelledby="about-title">
-        <h2 id="about-title">About me</h2>
-        <p>During my software engineering internship at Shenzhen Yaqi Technology (January–April 2026), I integrated YOLO segmentation and ONNX Runtime into an industrial camera application. I used C++ and Qt to keep capture, inference and display running asynchronously.</p>
-        <p>I work on the part of a robot system where a prediction becomes a physical command. I like to follow a failure through the camera frame, the action the policy returned and the target the controller received. That habit shapes how I design experiments and debug software.</p>
-        <div class="about-links" id="contact"><a href="assets/zhangwei-chen-cv.pdf">Download CV (PDF)</a><a href="mailto:1911057162@qq.com">1911057162@qq.com</a></div>
       </section>
     </main>
     <footer class="site-footer"><span>© 2026 Zhangwei Chen</span><a href="#top">Back to top ↑</a></footer>

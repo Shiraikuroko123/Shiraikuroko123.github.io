@@ -3,14 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#ffffff">
-  <title>Zhangwei Chen — Inference systems & robotics</title>
-  <meta name="description" content="Zhangwei Chen studies LLM inference scheduling, robot policy runtimes, and deployable vision systems.">
+  <meta name="theme-color" content="#fafaf7">
+  <title>Zhangwei Chen — Robotics, VLA &amp; Inference Systems</title>
+  <meta name="description" content="Zhangwei Chen researches vision-language-action (VLA) policy runtimes, Cartesian robot control, deployable vision systems, and LLM inference scheduling.">
   <link rel="canonical" href="https://shiraikuroko123.github.io/">
   <link rel="alternate" hreflang="en" href="https://shiraikuroko123.github.io/en.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Zhangwei Chen — Inference systems & robotics">
-  <meta property="og:description" content="Researching LLM inference scheduling, robot policy runtimes, and deployable vision systems.">
+  <meta property="og:title" content="Zhangwei Chen — Robotics, VLA &amp; Inference Systems">
+  <meta property="og:description" content="Researching vision-language-action policy runtimes, Cartesian robot control, deployable vision systems, and LLM inference scheduling.">
   <meta property="og:url" content="https://shiraikuroko123.github.io/">
   <meta property="og:image" content="https://shiraikuroko123.github.io/assets/showcase/rss-sawyer-rescue-poster.webp">
   <meta property="og:image:alt" content="Sawyer robot arm performing a rescue motion in Cartesian Replay.">
@@ -30,8 +32,25 @@
     </header>
     <main id="main">
       <section class="intro-section" id="about" aria-labelledby="intro-title">
-        <div class="intro-copy"><h1 id="intro-title">Researching systems<br><em>you can inspect.</em></h1><p class="intro-lede">I study the timing structure of large-model inference, the runtime of vision-language-action policies, and the boundary between simulation and deployable robotics.</p><p class="intro-body">I turn those questions into measurable delays, actions, trajectories, and logs, then publish the experiments so they can be opened, reproduced, and extended.</p></div>
-        <aside class="profile-card" aria-label="Profile"><div class="portrait"><img id="avatar-image" src="assets/profile-photo.png" alt="Zhangwei Chen" width="320" height="320"></div><dl class="profile-facts"><div><dt>Based</dt><dd>Shenzhen · China</dd></div><div><dt>Education</dt><dd>Wuhan University / Electronic Information</dd></div><div><dt>Focus</dt><dd>LLM inference · VLA · computer vision</dd></div></dl></aside>
+        <div class="intro-copy">
+          <h1 id="intro-title">Researching systems <br><em>you can inspect.</em></h1>
+          <p class="intro-lede">I study vision-language-action (VLA) policy runtimes, Cartesian robot control, and the timing structure between simulation and deployable robotics.</p>
+          <p class="intro-body">I turn those questions into measurable delays, actions, trajectories, and logs, then publish the experiments so they can be opened, reproduced, and extended.</p>
+          <div class="intro-actions">
+            <a class="button button-accent" href="assets/zhangwei-chen-cv.pdf">Download CV (PDF)</a>
+            <a class="text-link" href="https://github.com/Shiraikuroko123">GitHub ↗</a>
+            <a class="text-link" href="mailto:2022302121331@whu.edu.cn">2022302121331@whu.edu.cn</a>
+          </div>
+        </div>
+        <aside class="profile-card" aria-label="Profile">
+          <div class="portrait"><img id="avatar-image" src="assets/profile-photo.png" alt="Zhangwei Chen" width="320" height="320"></div>
+          <dl class="profile-facts">
+            <div><dt>Based</dt><dd>Shenzhen · China</dd></div>
+            <div><dt>Education</dt><dd>Wuhan University · B.Eng. (2026)</dd></div>
+            <div><dt>Focus</dt><dd>VLA · Robot Control · LLM Inference</dd></div>
+            <div><dt>Status</dt><dd>Full-Time RA · Available Jan 2027</dd></div>
+          </dl>
+        </aside>
       </section>
 
       <section class="experience-section" id="experience" aria-labelledby="experience-title">
@@ -40,7 +59,7 @@
           <article class="experience-item">
             <time datetime="2022-09">Sep 2022 – Jun 2026</time>
             <h3>Wuhan University</h3>
-            <p>B.Eng. in Electronic Information Engineering<br>GPA 3.43/4.0 · Average 85.37/100</p>
+            <p>B.Eng. in Electronic Information Engineering <br>GPA 3.43/4.0 · Average 85.37/100</p>
           </article>
           <article class="experience-item">
             <time datetime="2026-01">Jan – Apr 2026</time>
@@ -54,28 +73,12 @@
         <h3 class="group-title" id="research-projects-title">Selected research &amp; engineering</h3>
         <div class="project-list" aria-labelledby="research-projects-title">
         <article class="project-row">
-          <a class="project-main" href="https://shiraikuroko123.github.io/scara-vision-control/" aria-labelledby="title-scara-vision-control">
-            <div class="project-media"><video id="preview-scara-vision-control" autoplay muted playsinline loop poster="assets/showcase/scara-workcell.webp" aria-label="SCARA arm moving between work areas during the thesis demonstration.">
-                <source src="assets/showcase/scara-preview.mp4" type="video/mp4">
-              </video></div>
-            <div class="project-copy">
-              <p class="item-kicker">Undergraduate thesis · Wuhan University</p>
-              <h4 id="title-scara-vision-control">Machine Vision and Multi-Axis Motion Control for a SCARA Robot</h4>
-              <p class="summary">I built a Qt/C++ workstation that maps image coordinates to the robot’s work plane, selects continuous joint trajectories and handles controller requests to send or retry a point.</p>
-            </div>
-            <span class="open-arrow" aria-hidden="true">↗</span>
-          </a>
-          <div class="project-actions">
-            <a class="code-link" href="https://github.com/Shiraikuroko123/scara-vision-control" aria-label="Source code for Machine Vision and Multi-Axis Motion Control for a SCARA Robot">Source code</a>
-          </div>
-        </article>
-        <article class="project-row">
           <a class="project-main" href="https://shiraikuroko123.github.io/armbench-vla-runtime/" aria-labelledby="title-armbench-vla-runtime">
             <div class="project-media"><video id="preview-armbench-vla-runtime" autoplay muted playsinline loop poster="assets/showcase/panda-simulation.webp" aria-label="Panda arm in the MuJoCo simulation.">
                 <source src="assets/showcase/armbench-teaser.mp4" type="video/mp4">
               </video></div>
             <div class="project-copy">
-              <p class="item-kicker">Robot policies · LIBERO / MuJoCo</p>
+              <p class="item-kicker">VLA policies · IEEE RA-L (Under review) · LIBERO / MuJoCo</p>
               <h4 id="title-armbench-vla-runtime">VLA-Sync</h4>
               <p class="summary">I tested where a robot arm should resume an action sequence when a policy response arrives late. In 120 matched LIBERO-Spatial episodes, aligning the action to the observation age raised successes from 100 to 114.</p>
             </div>
@@ -91,7 +94,7 @@
                 <source src="assets/showcase/rss-sawyer-rescue-1080p.mp4" type="video/mp4">
               </video></div>
             <div class="project-copy">
-              <p class="item-kicker">Robot control · Sawyer simulation</p>
+              <p class="item-kicker">Robot control · RSS 2027 (Under review) · Panda / Sawyer</p>
               <h4 id="title-rss-cartesian-target-replay">When Does Reading a Cartesian Target Change Robot Replay?</h4>
               <p class="summary">I replayed the same Sawyer pushes under two control conditions and traced when reading the stored target changed contact with the object.</p>
             </div>
@@ -107,7 +110,7 @@
                 <source src="assets/showcase/ral-fetch-pick-place-drop-1080p.mp4" type="video/mp4">
               </video></div>
             <div class="project-copy">
-              <p class="item-kicker">Robot control · Replay telemetry</p>
+              <p class="item-kicker">Robot control · IEEE RA-L (Under review) · Franka / DROID</p>
               <h4 id="title-ral-controller-target-readback">Reconstructing Cartesian Controller Targets from Replay Telemetry</h4>
               <p class="summary">I studied which logged fields and timestamps let us recover a controller’s target, using simulated replays, Franka controller software and recorded DROID robot data.</p>
             </div>
@@ -118,10 +121,26 @@
           </div>
         </article>
         <article class="project-row">
+          <a class="project-main" href="https://shiraikuroko123.github.io/scara-vision-control/en.html" aria-labelledby="title-scara-vision-control">
+            <div class="project-media"><video id="preview-scara-vision-control" autoplay muted playsinline loop poster="assets/showcase/scara-workcell.webp" aria-label="SCARA arm moving between work areas during the thesis demonstration.">
+                <source src="assets/showcase/scara-preview.mp4" type="video/mp4">
+              </video></div>
+            <div class="project-copy">
+              <p class="item-kicker">Real-robot capstone · Wuhan University · C++ / Qt</p>
+              <h4 id="title-scara-vision-control">Machine Vision and Multi-Axis Motion Control for a SCARA Robot</h4>
+              <p class="summary">I built a Qt/C++ workstation that maps image coordinates to the robot’s work plane, selects continuous joint trajectories and handles controller requests to send or retry a point.</p>
+            </div>
+            <span class="open-arrow" aria-hidden="true">↗</span>
+          </a>
+          <div class="project-actions">
+            <a class="code-link" href="https://github.com/Shiraikuroko123/scara-vision-control" aria-label="Source code for Machine Vision and Multi-Axis Motion Control for a SCARA Robot">Source code</a>
+          </div>
+        </article>
+        <article class="project-row">
           <a class="project-main" href="https://shiraikuroko123.github.io/immediate-refill/" aria-labelledby="title-immediate-refill">
             <div class="project-media"><img src="assets/showcase/immediate-refill.webp" alt="Timeline comparing the decoding schedules on an A800." loading="lazy" decoding="async"></div>
             <div class="project-copy">
-              <p class="item-kicker">LLM inference · GPU scheduling</p>
+              <p class="item-kicker">LLM inference · GPU scheduling · A800</p>
               <h4 id="title-immediate-refill">When Is Immediate Refill Optimal for Parallel Voting?</h4>
               <p class="summary">I studied when to refill a free decoding slot. For three requests of 256, 128 and 128 tokens on an A800, delaying the third request reduced median wall-clock time by 2.46%.</p>
             </div>
@@ -133,7 +152,7 @@
         </article>
         </div>
         <h3 class="group-title" id="more-projects-title">Personal projects</h3>
-        <div class="project-list" aria-labelledby="more-projects-title">
+        <div class="project-list project-list-secondary" aria-labelledby="more-projects-title">
         <article class="project-row">
           <a class="project-main" href="https://shiraikuroko123.github.io/paperfield/" aria-labelledby="title-paperfield">
             <div class="project-media"><img src="assets/showcase/paperfield-workspace.webp" alt="Paperfield research workspace." loading="lazy" decoding="async"></div>
@@ -177,7 +196,7 @@
     <footer class="site-footer" id="contact">
       <span>© 2026 Zhangwei Chen</span>
       <nav class="contact-links" aria-label="Contact and CV">
-        <a href="mailto:1911057162@qq.com">1911057162@qq.com</a>
+        <a href="mailto:2022302121331@whu.edu.cn">2022302121331@whu.edu.cn</a>
         <a href="https://github.com/Shiraikuroko123">GitHub</a>
         <a href="assets/zhangwei-chen-cv.pdf">Download CV (PDF)</a>
       </nav>
